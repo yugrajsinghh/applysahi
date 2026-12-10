@@ -13,6 +13,8 @@ HateExam is an independent, free collection of browser-based tools for preparing
 - HEIC to JPG converter: https://hateexam.com/tools/heic-to-jpg
 - JPG and images to PDF converter: https://hateexam.com/tools/image-to-pdf
 - PDF merger: https://hateexam.com/tools/pdf-merger
+- PDF splitter and page organizer: https://hateexam.com/tools/pdf-organizer
+- PDF to JPG converter: https://hateexam.com/tools/pdf-to-jpg
 
 ## Exam guides
 The exam guide directory is https://hateexam.com/exams. Each guide cites an official source and states its evidence level. Requirements can change, so users must verify the current official notification and application portal.

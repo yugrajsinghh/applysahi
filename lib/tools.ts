@@ -9,6 +9,8 @@ import {
   RefreshCw,
   ScanFace,
   FileArchive,
+  ListOrdered,
+  FileOutput,
 } from 'lucide-react';
 
 export const siteTools = [
@@ -80,6 +82,20 @@ export const siteTools = [
     name: 'PDF compressor',
     short: 'Reduce scanned PDFs toward a target KB.',
     icon: FileArchive,
+    color: 'blue',
+  },
+  {
+    slug: 'pdf-organizer',
+    name: 'PDF splitter & organizer',
+    short: 'Split, reorder, rotate or remove PDF pages.',
+    icon: ListOrdered,
+    color: 'green',
+  },
+  {
+    slug: 'pdf-to-jpg',
+    name: 'PDF to JPG',
+    short: 'Convert PDF pages into separate JPG images.',
+    icon: FileOutput,
     color: 'blue',
   },
 ] as const;

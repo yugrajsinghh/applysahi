@@ -24,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tools/heic-to-jpg',
     '/tools/pdf-merger',
     '/tools/pdf-compressor',
+    '/tools/pdf-organizer',
+    '/tools/pdf-to-jpg',
   ];
   const pages: MetadataRoute.Sitemap = paths.map((path) => ({
     url: `${siteUrl}${path}`,
